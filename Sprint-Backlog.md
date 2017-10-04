@@ -24,7 +24,7 @@
 
 6. Disseny de software i implementació d'equips de peresosos.
     ** Estimated time: 5h
-    ** Assignee: Adrà Torralba
+    ** Assignee: Adrià Torralba
 
 7. Disseny de software  i implementació dels tipus de peresosos.
     ** Estimated time: 5h
