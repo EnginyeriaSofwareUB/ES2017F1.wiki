@@ -49,6 +49,7 @@
 
 * Com a programador, vull que hi hagi tests unitaris per controlar el correcte funcionament dels algorismes a mesura que es produeix codi.
 * Com a programador, vull que s’utilitzin patrons de disseny de software per fer el codi més escalable i fàcil de refactoritzar.
+* Com a programador, vull que l'usuari tingui un mecanisme per reportar errors del joc.
 
 
 
