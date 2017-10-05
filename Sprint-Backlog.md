@@ -3,12 +3,12 @@
     * Assignee: Ixent
 
 1. Creació menú principal.
-    * Estimated time: 30min
-    * Assignee: 
+    * Estimated time: 1:30min
+    * Assignee: Alberto 
 
 2. Disseny menú principal.
     * Estimated time: 2h
-    * Assignee: 
+    * Assignee: Alberto
 
 3. Programar moviment espacial dins el mapa d'un objecte.
     * Estimated time: 4h
