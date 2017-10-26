@@ -9,3 +9,12 @@ El Json **slothapedia** conté la informació sobre els sloths i té el següent
 * '**ap**': Un int que representa els punts d'acció que pot fer en un torn.
 * '**photo**': Un string que indica el nom de la foto que li correspon.
 * '**idAb1, idAb2, idAb3**': Tendrà tres strings que representen la ID de les habilitats que li corresponen. Aquestes habilitats es poden trobar a l'altre JSON.
+
+Per software, la classe **Sloth** té els següents atributs:
+
+* **double attack, double defense, double hp**: Els guardo aquí com double per tema de quan els hague de passar per les equacions d'atac, defensa, bloqueig... És discutible, però de moment es queda així.
+* **int ap**: El nombre de punts d'acció que pot fer en un torn.
+* **int id**: La id es guarda al peresós en forma de int per temes de poder fer dos constructors diferents.
+* **string typeName**: Correspon al type del JSON.
+* **string idAb1, string idAb2, string idAb3**: Un string per les habilitats.
+* **Ability ab1, Ability ab2, Ability ab3**: Les habilitats en sí. Es creen es de l'AbilityFactory.
