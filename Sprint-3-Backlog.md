@@ -11,6 +11,6 @@
 11. Linkear Habilidades con Sloths. Assignado a José Luís. Tiempo estimado: 0,5h.
 12. Implementar Habilidad de Construcción de Terreno. Assignado a José Luís. Tiempo estimado: 5h.
 13. Hacer Modelos de Sloths. Assignado a José Peña. Tiempo estimado: 8h.
-14.Iluminar escena de Juego. Assignado a Albert Segura. Tiempo estimado: 1h.
+14. Iluminar escena de Juego. Assignado a Albert Segura. Tiempo estimado: 1h.
 15. Modificar Funcionamiento de la cámara. Assignado a Albert Segura. Tiempo estimado: 7h.
 16. Integración esqueleto Software. Assignado a José Lamas y Adrià Torralba. Tiempo estimado: 16h (8h+8h)
